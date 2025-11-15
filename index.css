@@ -1,0 +1,112 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+.container {
+    max-width: 24rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+.first {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    text-align: center;
+}
+.second {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2.5em;
+    text-align: center;
+    width: 100%;
+}
+button {
+    background-color: steelblue;
+}
+.email-info {
+    width: 100%;
+    position: relative;
+}
+.email-info p {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+input {
+    width: 100%;
+    padding: 1rem 0;
+    padding-left: 1rem;
+    border-radius: 2rem;
+    outline: none;
+    border: 3px solid 
+}
+button {
+    width: 100%;
+    padding: 1rem 0;
+    border-radius: 2rem;
+    color: white;
+    font-weight: bold;
+    border: none;
+    transition: all;
+    transition-duration: 500ms;
+    border: none;
+}
+.error, .success {
+    display: none;
+}
+.error {
+    color: red;
+}
+.success {
+    color: #00FF00;
+}
+button:hover {
+    background-color: aqua;
+    color: black;
+    cursor: pointer;
+}
+.third img {
+    width: 100%;
+}
+.fourth {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+.fourth img {
+    width: 2rem;
+    cursor: pointer;
+}
+@media only screen and (min-width:37.5rem) {
+    .container {
+        max-width: 40rem;
+    }
+    .second {
+        flex-direction: row;
+    }
+    .email-info {
+        width: 70%;
+    }
+    button {
+        width: 30%;
+    }
+    .email-info p {
+    left: 10%;
+    transform: translateX(-10%);
+}
+}
